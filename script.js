@@ -43,10 +43,10 @@ const gamesData = [
         link: "https://daytonyb.github.io/tower/",
     },
     {
-        title: "Tagshift",
-        description: "A local multiplayer game: Tag with a twist!",
+        title: "Tagshift (Demo)",
+        description: "A local multiplayer tag based game.",
         image: "tagshift.png",
-        link: "https://daytonyb.github.io/Tagshift/",
+        link: "https://daytonyb.github.io/tagshiftDemo/",
     }
 ];
 
