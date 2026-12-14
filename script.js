@@ -47,7 +47,14 @@ const gamesData = [
         description: "A local multiplayer tag based game.",
         image: "tagshift.png",
         link: "https://daytonyb.github.io/tagshiftDemo/",
-    }
+    },
+
+    {
+        title: "Tetris",
+        description: "A game where blocks fall and you clear lines.",
+        image: "tetris.png",
+        link: "https://daytonyb.github.io/tetris/",
+    },
 ];
 
 // 2. Grab the container from the HTML
