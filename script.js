@@ -48,12 +48,17 @@ const gamesData = [
         image: "tagshift.png",
         link: "https://daytonyb.github.io/tagshiftDemo/",
     },
-
     {
         title: "Tetris",
         description: "A game where blocks fall and you clear lines.",
         image: "tetris.png",
         link: "https://daytonyb.github.io/tetris/",
+    },
+    {
+        title: "Stack Theory",
+        description: "A tetris rougelike based off balatro.",
+        image: "stack.png",
+        link: "https://daytonyb.github.io/stack/",
     },
 ];
 
